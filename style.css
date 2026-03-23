@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-image: 
+        linear-gradient(rgba(80,0,150,0.7), rgba(19, 1, 8, 0.7)),
+        url("banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* BOX */
+.counter-box {
+    color: rgb(197, 27, 27);
+    margin-bottom: 30px;
+}
+
+/* DIAMOND ICON */
+.icon-box {
+    width: 70px;
+    height: 70px;
+    border: 1px solid white;
+    transform: rotate(45deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+}
+
+.icon-box i {
+    transform: rotate(-45deg);
+    color: #ffcc00;
+    font-size: 24px;
+}
+
+/* NUMBER */
+.counter {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+/* TEXT */
+.counter-box p {
+    letter-spacing: 2px;
+    font-size: 14px;
+}
